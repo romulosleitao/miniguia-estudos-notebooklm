@@ -95,3 +95,5 @@ Sobre Ferramentas (Copilot vs Cursor):
 *   **Pedagogia de Aprendizado (Learning by Teaching):** Estudo de Stanford (SCALE Initiative, 2025) sobre a inversão de papéis para o ensino de CS usando LLMs para evitar a dependência e a cópia cega de alunos [17, 18].
 *   **Agentic SDLC & Spec-Driven Development:** Pesquisas da PwC (2026), McKinsey e práticas empresariais enfatizando que profissionais utilizam metodologias rigorosas de arquitetura, testes e integração contínua, rejeitando a automação indisciplinada [26, 31, 32, 50].
 *   **A Abordagem "Profissionais Controlam, Não Dão Vibe":** Pesquisa de Huang et al. (2025), ressaltando a prática de revisão rigorosa por parte de desenvolvedores experientes [24, 25].
+
+[Histórico de Construção: Guia Prático,pdf](https://drive.google.com/file/d/1PSrgQ3wuvPEofBaWtHvLcCHpA4_ECp6x/view?usp=sharing)
